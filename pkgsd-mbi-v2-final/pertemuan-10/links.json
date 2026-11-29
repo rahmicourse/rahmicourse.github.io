@@ -14,11 +14,7 @@
     "judul": "gambar-pendukung",
     "url": "https://www.youtube.com/embed/69f9sCwhwYk"
     },
-    {
-    "judul": "Pembahasan",
-    "url": "https://rahmicourse.github.io/pkgsd-mbi-v2-final/pertemuan-10/teknik-asesmen.png"
-    },
-    {
+   {
     "judul": "Pembahasan",
     "url": "https://rahmicourse.github.io/pkgsd-mbi-v2-final/pertemuan-10/pembahasan.png"
   }
@@ -66,5 +62,9 @@
   ],
   "video": [],
   "games": [],
-  "extras": []
+  "extras": [ {
+    "judul": "Pembahasan",
+    "url": "https://rahmicourse.github.io/pkgsd-mbi-v2-final/pertemuan-10/teknik-asesmen.png"
+    },
+  ]
 }
